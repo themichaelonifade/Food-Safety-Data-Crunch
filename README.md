@@ -44,6 +44,6 @@ EDA involved providing answers to questions such as
 3.	What type of facilities are prone to violations.
 4.	What is the violation distribution in respect to the cities.
 
-For full details of the sql queries, click [here](./Sql_analysis/exploratory_analysis.sql)
+The sql queries can be [viewed at](./Sql_analysis/exploratory_analysis.sql)
 
 
