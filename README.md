@@ -39,13 +39,6 @@ EDA involved providing answers to questions such as
 3.	What type of facilities are prone to violations.
 4.	What is the violation distribution in respect to the cities.
 
-### Data Analysis
+For full details of data analysis process in sql, click [here](./Sql_analysis/exploratory_analysis.sql)
 
-For full details of data analysis process in sql, click [here](./Sql analysis/exploratory_analysis.sql)
 
-[tired](./test.md)
-Sql analysis/exploratory_analysis.sql
-
-[tootired](./test.sql)
-
-[okay](./test_on_test.md)
