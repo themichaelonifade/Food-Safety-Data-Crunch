@@ -42,3 +42,9 @@ EDA involved providing answers to questions such as
 ### Data Analysis
 
 For full details of data analysis process in sql, click [here](Sql analysis/exploratory_analysis)
+
+[tired](./test.md)
+
+[tootired](./test.sql)
+
+[okay](./test_on_test.md)
