@@ -31,6 +31,11 @@ Violation: This is a record of violations with the stipulated fine mandated on v
 - Postgresql – Data Analysis
 - Tableau – Data Visualization
 
+### Data Cleaning
+Preliminary cleaning was done in excel then finalized using sql. The cleaning in excel involved checking for duplicates, removing unwated rows etc. Full details is documented [here]()
+
+For the additional cleaning process done in sql, find the details by [clicking]()
+.
 ### Exploratory Data Analysis
 ---
 EDA involved providing answers to questions such as 
@@ -39,6 +44,6 @@ EDA involved providing answers to questions such as
 3.	What type of facilities are prone to violations.
 4.	What is the violation distribution in respect to the cities.
 
-For full details of data analysis process in sql, click [here](./Sql_analysis/exploratory_analysis.sql)
+For full details of the sql queries, click [here](./Sql_analysis/exploratory_analysis.sql)
 
 
