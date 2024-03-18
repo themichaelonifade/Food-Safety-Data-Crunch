@@ -40,9 +40,5 @@ EDA involved providing answers to questions such as
 4.	What is the violation distribution in respect to the cities.
 
 ### Data Analysis
----
-```postgresql
- 
 
-
-For full details of data analysis process in sql, click here
+For full details of data analysis process in sql, click [here](Sql analysis/exploratory_analysis)
