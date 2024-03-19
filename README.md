@@ -5,8 +5,11 @@
 - [Context](#context)
 - [Dataset Information](#dataset-information)
 - [Tools Used](#tools-used)
+- [Data Cleaning](#data-cleaning)
 - [Exploratory Data Analysis](#exploratory-data-analysis)
-- 
+- [Insights](#insights)
+- [Recommendations](#recommendations)
+- [Reference](#reference) 
 
 
 ### Project Overview
