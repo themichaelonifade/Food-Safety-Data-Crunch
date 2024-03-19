@@ -1,4 +1,4 @@
-# Food saftey Data Crunch
+# Food safety Data Crunch
 
 ## Table of Contents
 - [Project Overview](#project-overview)
@@ -9,7 +9,6 @@
 - [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Insights](#insights)
 - [Recommendations](#recommendations)
-- [Reference](#reference) 
 
 
 ### Project Overview
