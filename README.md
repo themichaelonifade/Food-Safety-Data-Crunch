@@ -62,4 +62,8 @@ The sql queries can be viewed [at](./Sql_analysis/exploratory_analysis.sql)
 
 ### Recommendations
 ---
-1.
+1. Sensitization programmes that reiterate the importance of food safety need be heightened for resturants and grocery facilities as these are the major grounds for violations.
+2. A review for the entire production/processing line for 'Illinois Sportservice Inc.' and 'Taqueria El Ranchito' should be carried out to highlight key areas that result in violations. Such review can be extended to 'Jimmy G's' and 'Food 4 less' as all are establishmets with high violations.
+3. Inspection numbers for the coming year should be increased as inspections is the number one fire-sure way to ensure that establishments are adhereing to the safety principles/procedures.
+4. A pass rate target should be created for the coming year as it becomes difficult to thorough assess expectations for inspections that result in a pass. The current figures for pass falls considerably short when compared with pass rates for other states such as Texas with similar analysis which aims at a 95% pass rate for inpectaions. View the cited report [here](http://fortworthtexas.clearpointstrategy.com/safety/percent-of-permitted-restaurants-with-a-passing-health-inspection-score/). Facilities should be subjectd to closure or heavier fine if found short of the target pass mark.
+5. More attention should be paid to the organization's records. This analysis excluded inspections for establishments which had no relative record in the establishments record. Facility and inspection types should be clearly defined and catergorized for more accurate results.       
