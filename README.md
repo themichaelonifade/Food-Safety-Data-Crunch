@@ -21,7 +21,7 @@ As a trained Data analyst working in a food safety/quality regulatory organizati
 
 ### Dataset Information
 ---
-The dataset used for this project was obtained from kaggle, click [here](https://www.kaggle.com/datasets/thedevastator/food-inspection-violations-dataset). 
+The dataset used for this project was obtained from [kaggle](https://www.kaggle.com/datasets/thedevastator/food-inspection-violations-dataset). 
 The dataset consists of 5 tables namely: Establishment, Inspection, Violation, Employee and Inspection point. For the scope of this project, employee and inspection point tables were not utilized. A brief description of the information contained in the tables are given as follows:
 Establishment: This contains information about the various types and names of establishments present in the organization’s database
 Inspection: This houses inspection information carried out as well as the outcome of such inspections   
