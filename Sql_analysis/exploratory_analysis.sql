@@ -95,3 +95,37 @@ GROUP BY
 ORDER BY
 	overall_percentage DESC;
 
+
+-- 6) VIOLATION DISTRIBUTION PER WARD
+
+WITH ward_cte AS (
+SELECT 
+	inspection.inspection_id,
+	inspection_type,
+	establishment.license_no,
+	risk_level,
+	ward
+FROM 
+	inspection
+RIGHT JOIN 
+	violation
+ON
+	inspection.inspection_id = violation.inspection_id
+JOIN
+	establishment
+ON 
+	inspection.license_no = establishment.license_no )
+
+SELECT
+	ward, 
+	risk_level,
+	COUNT(ward) total_count
+FROM 
+	ward_cte
+GROUP BY
+	1,2
+ORDER BY
+	ward,
+	total_count DESC,
+	risk_level;
+
