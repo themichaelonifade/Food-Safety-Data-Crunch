@@ -9,11 +9,13 @@
 - [Exploratory Data Analysis](#exploratory-data-analysis)
 - [Insights](#insights)
 - [Recommendations](#recommendations)
+- [Visualization](#visualization)
+- [Referrences](#referrences)
 
 
 ### Project Overview
 ---
-As a trained Food technologist starting out a career in Data analytics, I made an attempt to showcase food safety concerns as would be analyzed by regulatory bodies in a bid to address food safety concerns. Food safety, according to the USDA, is defined as conditions and practices that preserve the quality of food to prevent contamination and food-borne illnesses. 
+As a trained Food technologist starting out a career in Data analytics, I made an attempt to showcase food safety concerns as would be analyzed by regulatory bodies in a bid to address food safety concerns. Food safety, according to the Food and Agricauture Organization of the United Nations (FAO), is defined as a science-based discipline, process or action that prevents food from containing substances that could harm a person’s health. Food safety aims to have food that is safe to eat throught the use of conditions and practices that preserve the quality of food to prevent contamination and food-borne illnesses. 
 
 ### Context
 ---
@@ -53,7 +55,7 @@ The sql queries can be viewed [at](./Sql_analysis/exploratory_analysis.sql)
 1. There was a postive correlation between the number of establishments inspected and number of violations for the years analysed. There was, however, a slight decline in these figures between 2011 and 2012 even though there was an increase in the total number of inspections carried out.
 2. Resturants were discovered to have the highest overall instances of violations while facilties that provide groceries had the highest cases of violation for facilities appointed a risk level of 3, this accounts for more than 70% for this risk level.
 3. Certain establishments have over the years consistently violated safety standards. Exploratory analysis reveal violations as high as 321 and 278 over a eight(8) year period(average of 30 violations per year). This suggests a blatant disregard for food safty policies.
-4. A 70% decline in inspecion numbers was recorded for 2017 as against 2010 which had second lowest number of inspections for all the years. This decline could result in laxity on the part of the establishments in ensuring adherence to food safety policies.
+4. A 70% decline in inspecion numbers was recorded for 2017 as against 2010 which had second lowest number of inspections for all the years. This decline could result in laxity on the part of the organization in ensuring adherence to food safety policies.
 5. Inspection results showed 60% percent pass rate for overall inspections. This reduces to 45% for inspections carried out in establishments with a risk level of 3. There was in increase in the overall pass numbers from 2016 to 2017 but this could be as a result of the latter year having way less number of inspections.
 6. Lots of inconsistencies were encountered in the file provided for analysis. Clear catergories for facility types would lead to more accurate results.
 7. Chicago accounted for 99% of establishments in the database, inspected and with violations.
@@ -62,7 +64,16 @@ The sql queries can be viewed [at](./Sql_analysis/exploratory_analysis.sql)
 ### Recommendations
 ---
 1. Sensitization programmes that reiterate the importance of food safety need be heightened for resturants and grocery facilities as these are the major grounds for violations.
-2. A review for the entire production/processing line for 'Illinois Sportservice Inc.' and 'Taqueria El Ranchito' should be carried out to highlight key areas that result in violations. Such review can be extended to 'Jimmy G's' and 'Food 4 less' as all are establishmets with high violations.
+2. A Hazarad Analaysis and Critical Control Point (HACCP) review for the entire production/processing line for 'Illinois Sportservice Inc.' and 'Taqueria El Ranchito' should be carried out to highlight key areas that result in violations. Such review can be extended to 'Jimmy G's' and 'Food 4 less' as all are establishmets with high violations.
 3. Inspection numbers for the coming year should be increased as inspections is the number one fire-sure way to ensure that establishments are adhereing to the safety principles/procedures.
 4. A pass rate target should be created for the coming year as it becomes difficult to thorough assess expectations for inspections that result in a pass. The current figures for pass falls considerably short when compared with pass rates for other states such as Texas with similar analysis which aims at a 95% pass rate for inpectaions. View the cited report [here](http://fortworthtexas.clearpointstrategy.com/safety/percent-of-permitted-restaurants-with-a-passing-health-inspection-score/). Facilities should be subjected to closure or heavier fine if found short of the target pass mark.
-5. More attention should be paid to the organization's records. This analysis excluded inspections for establishments which had no relative record in the establishments record. Facility and inspection types should be clearly defined and catergorized for more accurate results.       
+5. More attention should be paid to the organization's records. This analysis excluded inspections for establishments which had no relative record in the establishments record. Facility and inspection types should be clearly defined and catergorized for more accurate results.
+
+### Visualization
+
+A snapshot of the daahboard ia given below. Click for an interactive one
+
+
+### Referrences
+1) https://www.fao.org/food-safety/background/qa-on-food-safety/en/
+2) 
