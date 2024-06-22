@@ -15,11 +15,11 @@
 
 ### Project Overview
 ---
-As a trained Food technologist starting out a career in Data analytics, I made an attempt to showcase food safety concerns as would be analyzed by regulatory bodies in a bid to address food safety concerns. Food safety, according to the Food and Agricauture Organization of the United Nations (FAO), is defined as a science-based discipline, process or action that prevents food from containing substances that could harm a person’s health. Food safety aims to have food that is safe to eat throught the use of conditions and practices that preserve the quality of food to prevent contamination and food-borne illnesses. 
+As a trained Food technologist starting out a career in Data analytics, I made an attempt to showcase food safety concerns as would be analyzed by regulatory bodies in a bid to address food safety concerns. Food safety, according to the Food and Agriculture Organization of the United Nations (FAO), is defined as a science-based discipline, process or action that prevents food from containing substances that could harm a person’s health. Food safety aims to have food that is safe to eat through the use of conditions and practices that preserve the quality of food to prevent contamination and food-borne illnesses. 
 
 ### Context
 ---
-As a trained Data analyst working in a food safety/quality regulatory organization, I’ve been tasked by the new head to create a summary of the activities of the department for a number of prior years. This summary is meant to help guide efforts in **reducing food safety issues** for the coming year. Insights and recommendations should be submitted in two (2) weeks. 
+As a trained Data analyst working in a food safety and quality regulatory organization, I’ve been tasked by the new head to create a summary of the activities of the department for a number of prior years. This summary is meant to help guide efforts in **reducing food safety cases and incidences** for the coming year. Insights and recommendations should be submitted in two (2) weeks. 
 
 ### Dataset Information
 ---
