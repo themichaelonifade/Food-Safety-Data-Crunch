@@ -52,7 +52,7 @@ EDA involved providing answers to questions such as
 3.	What type of facilities are prone to violations.
 4.	What is the violation distribution in respect to the cities.
 
-The sql queries can be viewed [at](./Sql_analysis/exploratory_analysis.sql)
+The sql queries can be viewed at this [section](./Sql_analysis/exploratory_analysis.sql)
 
 ### Insights
 ---
@@ -82,4 +82,4 @@ A snapshot of the daahboard ia given below. Click for an interactive one
 ### Referrences
 ---
 1) https://www.fao.org/food-safety/background/qa-on-food-safety/en/
-2) 
+2) http://fortworthtexas.clearpointstrategy.com/safety/percent-of-permitted-restaurants-with-a-passing-health-inspection-score/
