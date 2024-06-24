@@ -1,5 +1,8 @@
 # Food safety Data Crunch
 
+![food safety 2](https://github.com/themichaelonifade/Food-Safety-Data-Crunch/assets/163679606/5fd67535-92fa-4e44-a20e-1a0d6d8c91ca)
+
+
 ## Table of Contents
 - [Project Overview](#project-overview)
 - [Context](#context)
