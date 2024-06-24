@@ -25,8 +25,11 @@ As a trained Data analyst working in a food safety and quality regulatory organi
 ---
 The dataset used for this project was obtained from [kaggle](https://www.kaggle.com/datasets/thedevastator/food-inspection-violations-dataset). 
 The dataset consists of 5 tables namely: Establishment, Inspection, Violation, Employee and Inspection point. For the scope of this project, employee and inspection point tables were not utilized. A brief description of the information contained in the tables are given as follows:
-Establishment: This contains information about the various types and names of establishments present in the organization’s database
-Inspection: This houses inspection information carried out as well as the outcome of such inspections   
+
+Establishment: This contains information about the various types and names of establishments present in the organization’s database.
+
+Inspection: This houses inspection information carried out as well as the outcome of such inspections.
+
 Violation: This is a record of violations with the stipulated fine mandated on violators.
 
 ### Tools Used
@@ -36,10 +39,11 @@ Violation: This is a record of violations with the stipulated fine mandated on v
 - Tableau – Data Visualization
 
 ### Data Cleaning
+---
 Preliminary cleaning was done in excel then finalized using sql. The cleaning in excel involved checking for duplicates, removing unwated rows etc. Full details is documented [here]()
 
-For the additional cleaning process done in sql, find the details by [clicking](Sql_analysis/data_cleaning.md)
-.
+For the additional cleaning process done in sql, find the details [here](Sql_analysis/data_cleaning.md)
+
 ### Exploratory Data Analysis
 ---
 EDA involved providing answers to questions such as 
@@ -70,10 +74,12 @@ The sql queries can be viewed [at](./Sql_analysis/exploratory_analysis.sql)
 5. More attention should be paid to the organization's records. This analysis excluded inspections for establishments which had no relative record in the establishments record. Facility and inspection types should be clearly defined and catergorized for more accurate results.
 
 ### Visualization
+---
 
 A snapshot of the daahboard ia given below. Click for an interactive one
 
 
 ### Referrences
+---
 1) https://www.fao.org/food-safety/background/qa-on-food-safety/en/
 2) 
