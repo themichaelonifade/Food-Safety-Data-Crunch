@@ -40,7 +40,7 @@ Violation: This is a record of violations with the stipulated fine mandated on v
 
 ### Data Cleaning
 ---
-Preliminary cleaning was done in excel then finalized using sql. The cleaning in excel involved checking for duplicates, removing unwated rows etc. Full details is documented [here]()
+Preliminary cleaning was done in excel then finalized using sql. The cleaning in excel involved checking for duplicates, removing unwated rows etc. Full details is documented [here](data_cleaning.md)
 
 For the additional cleaning process done in sql, find the details [here](Sql_analysis/data_cleaning.md)
 
