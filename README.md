@@ -79,7 +79,11 @@ The sql queries can be viewed at this [section](./Sql_analysis/exploratory_analy
 ### Visualization
 ---
 
-A snapshot of the daahboard ia given below. Click for an interactive one
+A snapshot of the dashboard is given below. Click [here]() for an interactive one.
+
+
+![Dashboard 2 (2)](https://github.com/themichaelonifade/Food-Safety-Data-Crunch/assets/163679606/962b88f0-8276-4222-ac9d-6637dbf9a276)
+
 
 
 ### Referrences
