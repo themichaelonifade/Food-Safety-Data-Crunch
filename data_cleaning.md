@@ -5,7 +5,7 @@ The dataset consisted of 5 csv files namely
 4) Employee
 5) Inspection_point.
 
-For the scope of the project, The employee dataset was excluded. The inspection_point dataset could not be used in the analysis as the information it contained lacked clarity.
+For the scope of the project, The employee dataset was excluded as the scope of this project does not cover analysis of the employees. The inspection_point dataset could not be used in the analysis as the information it contained lacked clarity.
 
 ## The Data cleaning process
 
