@@ -3,6 +3,7 @@
 ![food safety 2](https://github.com/themichaelonifade/Food-Safety-Data-Crunch/assets/163679606/5fd67535-92fa-4e44-a20e-1a0d6d8c91ca)
 
 
+
 ## Table of Contents
 - [Project Overview](#project-overview)
 - [Context](#context)
@@ -16,6 +17,7 @@
 - [Referrences](#referrences)
 
 
+
 ### Project Overview
 ---
 As a trained Food technologist starting out a career in Data analytics, I made an attempt to showcase food safety concerns as would be analyzed by regulatory bodies in a bid to address food safety concerns. Food safety, according to the Food and Agriculture Organization of the United Nations (FAO), is defined as a science-based discipline, process or action that prevents food from containing substances that could harm a person’s health. Food safety aims to have food that is safe to eat through the use of conditions and practices that preserve the quality of food to prevent contamination and food-borne illnesses. 
@@ -23,6 +25,7 @@ As a trained Food technologist starting out a career in Data analytics, I made a
 ### Context
 ---
 As a trained Data analyst working in a food safety and quality regulatory organization, I’ve been tasked by the new head to create a summary of the activities of the department for a number of prior years. This summary is meant to help guide efforts in **reducing food safety cases and incidences** for the coming year. Insights and recommendations should be submitted in two (2) weeks. 
+
 
 ### Dataset Information
 ---
@@ -35,17 +38,20 @@ Inspection: This houses inspection information carried out as well as the outcom
 
 Violation: This is a record of violations with the stipulated fine mandated on violators.
 
+
 ### Tools Used
 ---
 - Excel – Data Cleaning
 - Postgresql – Data Analysis
 - Tableau – Data Visualization
 
+
 ### Data Cleaning
 ---
 Preliminary cleaning was done in excel then finalized using sql. The cleaning in excel involved checking for duplicates, removing unwated rows etc. Full details is documented [here](data_cleaning.md)
 
 For the additional cleaning process done in sql, find the details [here](Sql_analysis/data_cleaning.md)
+
 
 ### Exploratory Data Analysis
 ---
@@ -56,6 +62,7 @@ EDA involved providing answers to questions such as
 4.	What is the violation distribution in respect to the cities.
 
 The sql queries can be viewed at this [section](./Sql_analysis/exploratory_analysis.sql)
+
 
 ### Insights
 ---
@@ -68,6 +75,7 @@ The sql queries can be viewed at this [section](./Sql_analysis/exploratory_analy
 7. Chicago accounted for 99% of establishments in the database, inspected and with violations.
 
 
+
 ### Recommendations
 ---
 1. Sensitization programmes that reiterate the importance of food safety need be heightened for resturants and grocery facilities as these are the major grounds for violations.
@@ -76,6 +84,8 @@ The sql queries can be viewed at this [section](./Sql_analysis/exploratory_analy
 4. A pass rate target should be created for the coming year as it becomes difficult to thorough assess expectations for inspections that result in a pass. The current figures for pass falls considerably short when compared with pass rates for other states such as Texas with similar analysis which aims at a 95% pass rate for inpectaions. View the cited report [here](http://fortworthtexas.clearpointstrategy.com/safety/percent-of-permitted-restaurants-with-a-passing-health-inspection-score/). Facilities should be subjected to closure or heavier fine if found short of the target pass mark.
 5. More attention should be paid to the organization's records. This analysis excluded inspections for establishments which had no relative record in the establishments record. Facility and inspection types should be clearly defined and catergorized for more accurate results.
 
+   
+
 ### Visualization
 ---
 
@@ -83,6 +93,7 @@ A snapshot of the dashboard is given below. Click [here](https://public.tableau.
 
 
 ![Dashboard 2 (4)](https://github.com/themichaelonifade/Food-Safety-Data-Crunch/assets/163679606/6110c304-f402-4509-aefd-f4deca643329)
+
 
 
 
